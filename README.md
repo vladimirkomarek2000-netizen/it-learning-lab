@@ -28,4 +28,28 @@ Krok za krokem, jak výměna probíhala:
 * Ověřil jsem si, že dodržení přesného technologického postupu a čistota práce jsou klíčem k bezchybnému výsledku – stejně jako při konfiguraci jakéhokoliv softwaru nebo hardwaru.
 
 ---
+
+## Případová studie: Automatizace úklidu složky Downloads v Pythonu
+
+### 1. Popis problému
+* **Symptomy:** Složka "Stažené soubory" (Downloads) se neustále přeplňovala instalačními soubory (`.exe`) a staženými obrázky (`.jpg`, `.png`), což vedlo k nepřehlednosti a plýtvání místem na disku.
+* **Cíl:** Vytvořit automatizovaný skript, který složku samostatně projde, obrázky roztřídí do speciální podsložky a nepotřebné instalátory bezpečně smaže.
+
+### 2. Analýza a návrh řešení
+Rozhodl jsem se využít jazyk **Python** a jeho vestavěné knihovny pro práci s operačním systémem:
+* Knihovnu `os` pro procházení složek, ověřování existence cest a mazání souborů.
+* Knihovnu `shutil` pro samotné přesouvání souborů z místa na místo.
+* Implementoval jsem logické proměnné jako počítadla, aby skript na konci podal přesný report o své aktivitě.
+
+### 3. Logika kódu (Jak to funguje)
+1. Skript načte obsah složky pouze jednou, aby šetřil systémové prostředky.
+2. Pomocí cyklu `for` bere jeden soubor po druhém.
+3. Využívá podmínky (`if` / `elif`) a metodu `.endswith()`. Pokud soubor splňuje podmínku, provede se akce a počítadlo se navýší o 1.
+4. Na konci program převede čísla na text (`str()`) a vypíše finální statistiku.
+
+### 4. Výsledek a ponaučení
+* Proces, který dříve vyžadoval ruční klikání a mazání, nyní proběhne během jedné vteřiny po spuštění skriptu.
+* Naučil jsem se základy práce s proměnnými, podmínkami, cykly a hlavně to, jak propojit kód s reálným souborovým systémem ve Windows.
+
+---
 *Tento zápis byl vytvořen jako součást mého praktického studia.*
